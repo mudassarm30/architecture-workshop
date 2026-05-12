@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new *)",
+      "Bash(dotnet run *)",
+      "Bash(mkdir -p /home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory && cd /home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory && dotnet new console -n AbstractFactoryDemo 2>&1)"
+    ]
+  }
+}

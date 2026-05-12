@@ -1,0 +1,14 @@
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/bin/Debug/net8.0/BuilderDemo
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/bin/Debug/net8.0/BuilderDemo.deps.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/bin/Debug/net8.0/BuilderDemo.runtimeconfig.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/bin/Debug/net8.0/BuilderDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/bin/Debug/net8.0/BuilderDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.AssemblyInfoInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.AssemblyInfo.cs
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.csproj.CoreCompileInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/refint/BuilderDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/BuilderDemo.genruntimeconfig.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/04-builder/BuilderDemo/obj/Debug/net8.0/ref/BuilderDemo.dll

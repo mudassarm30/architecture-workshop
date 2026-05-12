@@ -1,0 +1,14 @@
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/bin/Debug/net8.0/PrototypeDemo
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/bin/Debug/net8.0/PrototypeDemo.deps.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/bin/Debug/net8.0/PrototypeDemo.runtimeconfig.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/bin/Debug/net8.0/PrototypeDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/bin/Debug/net8.0/PrototypeDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.AssemblyInfoInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.AssemblyInfo.cs
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.csproj.CoreCompileInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/refint/PrototypeDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/PrototypeDemo.genruntimeconfig.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/05-prototype/PrototypeDemo/obj/Debug/net8.0/ref/PrototypeDemo.dll

@@ -1,0 +1,14 @@
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/bin/Debug/net8.0/FactoryMethodDemo
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/bin/Debug/net8.0/FactoryMethodDemo.deps.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/bin/Debug/net8.0/FactoryMethodDemo.runtimeconfig.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/bin/Debug/net8.0/FactoryMethodDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/bin/Debug/net8.0/FactoryMethodDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.AssemblyInfoInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.AssemblyInfo.cs
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.csproj.CoreCompileInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/refint/FactoryMethodDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/FactoryMethodDemo.genruntimeconfig.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/02-factory-method/FactoryMethodDemo/obj/Debug/net8.0/ref/FactoryMethodDemo.dll

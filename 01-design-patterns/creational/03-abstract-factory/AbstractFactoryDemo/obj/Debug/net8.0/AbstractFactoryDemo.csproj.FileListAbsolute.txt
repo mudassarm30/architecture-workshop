@@ -1,0 +1,14 @@
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/bin/Debug/net8.0/AbstractFactoryDemo
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/bin/Debug/net8.0/AbstractFactoryDemo.deps.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/bin/Debug/net8.0/AbstractFactoryDemo.runtimeconfig.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/bin/Debug/net8.0/AbstractFactoryDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/bin/Debug/net8.0/AbstractFactoryDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.AssemblyInfoInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.AssemblyInfo.cs
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.csproj.CoreCompileInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/refint/AbstractFactoryDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/AbstractFactoryDemo.genruntimeconfig.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/03-abstract-factory/AbstractFactoryDemo/obj/Debug/net8.0/ref/AbstractFactoryDemo.dll

@@ -1,0 +1,14 @@
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/bin/Debug/net8.0/SingletonDemo
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/bin/Debug/net8.0/SingletonDemo.deps.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/bin/Debug/net8.0/SingletonDemo.runtimeconfig.json
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/bin/Debug/net8.0/SingletonDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/bin/Debug/net8.0/SingletonDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.AssemblyInfoInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.AssemblyInfo.cs
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.csproj.CoreCompileInputs.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/refint/SingletonDemo.dll
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.pdb
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/SingletonDemo.genruntimeconfig.cache
+/home/mudassar/workspace/architecture-workshop/01-design-patterns/creational/01-singleton/SingletonDemo/obj/Debug/net8.0/ref/SingletonDemo.dll
